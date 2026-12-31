@@ -9,8 +9,6 @@ class AppPaths {
   static const String resetPassword = '/reset_password';
   static const String passwordChanged = '/password_changed';
 
-
-
   // ---------- Dashboard / Tabs ----------
   static const String dashboard = '/dashboard';
   static const String home = '/home';
@@ -24,7 +22,7 @@ class AppPaths {
   static const String notFound = '/404';
 }
 
- /*
+/*
 🧭 How to Use It
 Now instead of doing this (bad practice):
 NavigationServices.go('/home');
